@@ -1,0 +1,7 @@
+pair,residual_corr
+Llama-3.1-70B / Llama-3.3-70B,0.2212891029546568
+Llama-3.2-1B / Llama-3.2-3B,0.06074519730978743
+S03 / S04,0.18502104490404098
+Granite-3-2B / Granite-3-8B,0.07232205913425925
+mean over all pairs,-0.08142695322315231
+noise baseline -1/(M-1),-0.08333333333333333

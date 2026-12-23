@@ -1,0 +1,260 @@
+{
+ "sprout: mlp_regret: new deviations on the BCE benchmark level": [
+  -0.0016557470194301298,
+  -0.00333986487610027,
+  0.00012523180826085932
+ ],
+ "sprout: mlp_regret: new deviations on its own benchmark level": [
+  0.0012982681270224362,
+  -0.00032658690206065574,
+  0.002928619655273208
+ ],
+ "sprout: mlp_regret: new benchmark level under BCE deviations": [
+  -0.00048602210874407745,
+  -0.0019276452596127698,
+  0.0010007186266428206
+ ],
+ "sprout: mlp_regret: mean within-benchmark sd of p-hat, BCE then new": [
+  0.16159498973373523,
+  0.1604914569961829
+ ],
+ "sprout: mlp_regret: D, seed-level paired t and p (n=5)": [
+  4.433748545365431,
+  0.011388905179549842
+ ],
+ "sprout: mlp_centred: new deviations on the BCE benchmark level": [
+  0.00012989955720960988,
+  -0.0004003115016795701,
+  0.000662638976369116
+ ],
+ "sprout: mlp_centred: new deviations on its own benchmark level": [
+  0.00042019434604309564,
+  -8.334791512766095e-05,
+  0.0009286866424111812
+ ],
+ "sprout: mlp_centred: new benchmark level under BCE deviations": [
+  8.144085915795865e-05,
+  -0.0002619131196399275,
+  0.00039097463099609727
+ ],
+ "sprout: mlp_centred: mean within-benchmark sd of p-hat, BCE then new": [
+  0.16159498973373523,
+  0.16002891194719723
+ ],
+ "sprout: mlp_centred: D, seed-level paired t and p (n=5)": [
+  3.5588278658547594,
+  0.02361083209888893
+ ],
+ "sprout: near-duplicate clusters, prompts, largest": [
+  6590.0,
+  6633.0,
+  5.0
+ ],
+ "sprout: F: plain se, clustered se, clustered p": [
+  0.0024622867911177405,
+  0.002471172524402009,
+  1.8286379961644376e-40
+ ],
+ "sprout: F-B: plain se, clustered se, clustered p": [
+  0.00157028908141275,
+  0.001593085157186786,
+  1.1404744188090675e-07
+ ],
+ "sprout: D regret: plain se, clustered se, clustered p": [
+  0.0008592239146429094,
+  0.0008713061523569146,
+  0.01120318402476255
+ ],
+ "sprout: D centred: plain se, clustered se, clustered p": [
+  0.00028100234329118327,
+  0.0002829620771668347,
+  0.07346748526807859
+ ],
+ "sprout: benchmark means; + scalar difficulty x model slope; full MLP quality (all bench cost), gain": [
+  0.024750610046692587,
+  0.028372317522209062,
+  0.03184384405140295
+ ],
+ "sprout:   scalar difficulty minus benchmark means": [
+  0.0036217074755164787,
+  0.001997372071269078,
+  0.005350889123887531
+ ],
+ "sprout:   its model-specific R2": [
+  0.015474798220708453
+ ],
+ "sprout: kNN: query-level cost part": [
+  -0.00015856035443922805
+ ],
+ "sprout: kNN b25 quality": [
+  0.8574928367783109
+ ],
+ "sprout: MLP match: quality, cost share, quality diff to best single": [
+  0.835309812199444,
+  0.07801347168790944,
+  -0.012813207223847425,
+  -0.020915159637210377,
+  -0.0048283209426158115
+ ],
+ "sprout: MLP b10: quality, cost share, quality diff to best single": [
+  0.8452268936996921,
+  0.09666021830022602,
+  -0.002896125723599273,
+  -0.01071883039236446,
+  0.004880860500188182
+ ],
+ "sprout: MLP b25: quality, cost share, quality diff to best single": [
+  0.8642378994342197,
+  0.22703811890842746,
+  0.016114880010928218,
+  0.010014812113063182,
+  0.02275388213959319
+ ],
+ "sprout: shift mlp_in_dist: equal-weight, prompt-weight": [
+  0.04050199186291842,
+  0.06303446844886829
+ ],
+ "sprout: shift mlp: equal-weight, prompt-weight": [
+  -0.00031870605271129934,
+  0.010153519319886286
+ ],
+ "sprout: shift mlp_gated: equal-weight, prompt-weight": [
+  0.004152515168570673,
+  0.005685901939724862
+ ],
+ "sprout: capped responses, Titan empty (after cleaning)": [
+  11497.0,
+  425.0
+ ],
+ "routerbench: mlp_regret: new deviations on the BCE benchmark level": [
+  0.0005707579468098948,
+  -0.0009072675817498484,
+  0.002023120065736137
+ ],
+ "routerbench: mlp_regret: new deviations on its own benchmark level": [
+  0.0015639899979816064,
+  0.0002633806128677077,
+  0.0027996863541601426
+ ],
+ "routerbench: mlp_regret: new benchmark level under BCE deviations": [
+  -3.107367941476631e-05,
+  -0.0010187807607049493,
+  0.0009643843635750661
+ ],
+ "routerbench: mlp_regret: mean within-benchmark sd of p-hat, BCE then new": [
+  0.12024650250797397,
+  0.12009606112675097
+ ],
+ "routerbench: mlp_regret: D, seed-level paired t and p (n=5)": [
+  3.5634276262493585,
+  0.023513702704062635
+ ],
+ "routerbench: mlp_centred: new deviations on the BCE benchmark level": [
+  0.00044486573963598827,
+  -0.00016805713980732302,
+  0.0010316299971193353
+ ],
+ "routerbench: mlp_centred: new deviations on its own benchmark level": [
+  0.00045785555741861014,
+  -0.00013317681653543406,
+  0.00104226197402735
+ ],
+ "routerbench: mlp_centred: new benchmark level under BCE deviations": [
+  4.66126751389738e-06,
+  -0.00036851123864297444,
+  0.0003992398605191851
+ ],
+ "routerbench: mlp_centred: mean within-benchmark sd of p-hat, BCE then new": [
+  0.12024650250797397,
+  0.12187971230624242
+ ],
+ "routerbench: mlp_centred: D, seed-level paired t and p (n=5)": [
+  1.1692996514798262,
+  0.30720816296473996
+ ],
+ "routerbench: near-duplicate clusters, prompts, largest": [
+  5406.0,
+  5476.0,
+  57.0
+ ],
+ "routerbench: F: plain se, clustered se, clustered p": [
+  0.0022039063227292737,
+  0.0028302357001733676,
+  3.5892311256559256e-34
+ ],
+ "routerbench: F-B: plain se, clustered se, clustered p": [
+  0.0015621937766118082,
+  0.0015792445556908345,
+  3.1213429978820366e-12
+ ],
+ "routerbench: D regret: plain se, clustered se, clustered p": [
+  0.000713712550799264,
+  0.0007123210199443785,
+  0.005351215363319357
+ ],
+ "routerbench: D centred: plain se, clustered se, clustered p": [
+  0.0003277377339208151,
+  0.00032305346693471936,
+  0.08812143880948599
+ ],
+ "routerbench: benchmark means; + scalar difficulty x model slope; full MLP quality (all bench cost), gain": [
+  0.023710647674060097,
+  0.025145408365808246,
+  0.03339226590625218
+ ],
+ "routerbench:   scalar difficulty minus benchmark means": [
+  0.0014347606917481425,
+  4.0225289079358834e-05,
+  0.002765801651405063
+ ],
+ "routerbench:   its model-specific R2": [
+  0.015446023303267631
+ ],
+ "routerbench: kNN: query-level cost part": [
+  0.0014718766620305337
+ ],
+ "routerbench: kNN b25 quality": [
+  0.7629382761101421
+ ],
+ "routerbench: MLP match: quality, cost share, quality diff to best single": [
+  0.7837527392188548,
+  0.6027515858999623,
+  -9.495982773727144e-05,
+  -0.004045379845829581,
+  0.0036864043046210718
+ ],
+ "routerbench: MLP b10: quality, cost share, quality diff to best single": [
+  0.7017640613501115,
+  0.08979087720171826,
+  -0.08208363769648064,
+  -0.09208190285630655,
+  -0.07213358291155415
+ ],
+ "routerbench: MLP b25: quality, cost share, quality diff to best single": [
+  0.764116143164755,
+  0.23886624143915616,
+  -0.019731555881837236,
+  -0.026358427683373136,
+  -0.013308847700956587
+ ],
+ "routerbench: shift mlp_in_dist: equal-weight, prompt-weight": [
+  0.0743412396309907,
+  0.07011442011595242
+ ],
+ "routerbench: shift mlp: equal-weight, prompt-weight": [
+  0.00395987236182336,
+  0.009343433002494678
+ ],
+ "routerbench: shift mlp_gated: equal-weight, prompt-weight": [
+  0.0009795086095789798,
+  0.00288015948949796
+ ],
+ "sprout: token collisions": [
+  122,
+  134
+ ],
+ "routerbench: token collisions": [
+  47,
+  48
+ ]
+}

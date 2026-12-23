@@ -1,0 +1,34 @@
+{
+ "arc": {
+  "n_test": 221,
+  "flagged": 1
+ },
+ "grade-school-math": {
+  "n_test": 1118,
+  "flagged": 7
+ },
+ "hellaswag": {
+  "n_test": 1507,
+  "flagged": 0
+ },
+ "mbpp": {
+  "n_test": 64,
+  "flagged": 2
+ },
+ "mmlu": {
+  "n_test": 2106,
+  "flagged": 46
+ },
+ "mtbench": {
+  "n_test": 12,
+  "flagged": 0
+ },
+ "other": {
+  "n_test": 257,
+  "flagged": 95
+ },
+ "winogrande": {
+  "n_test": 191,
+  "flagged": 20
+ }
+}

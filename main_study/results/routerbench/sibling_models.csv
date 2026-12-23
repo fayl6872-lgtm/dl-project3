@@ -1,0 +1,6 @@
+pair,residual_corr
+R03 / R04,0.16323777035118828
+R03 / R02,0.18017845554057965
+llama-2-70b-chat / code-llama-instruct-34b-chat,0.016298855278568482
+mean over all pairs,-0.09938901615143537
+noise baseline -1/(M-1),-0.1

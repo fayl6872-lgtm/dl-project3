@@ -1,0 +1,10 @@
+# Shared protocol. Everything here was fixed before any test-set evaluation.
+seeds: [0, 1, 2, 3, 4]
+encoder: minilm
+lambda_grid: {low: 0.001, high: 1.0, num: 31}   # utility = quality - lambda * cost; cost in USD per 1,000 queries
+bootstrap: 2000
+tune_trials: 12          # identical number of validation trials for every learned method
+train:
+  max_epochs: 40
+  patience: 6
+  batch_size: 512
