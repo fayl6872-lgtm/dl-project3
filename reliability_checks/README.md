@@ -4,7 +4,7 @@ The [root runner](../reproduce.py) invokes these scripts in a temporary director
 
 | Mode | Inputs | What it checks |
 |---|---|---|
-| Aggregate | [fallback.json](../reliability_extension/results/fallback.json) and [lodo.json](../reliability_extension/results/lodo.json) | Per-family AIQ, calibration and detection summaries, equal and prompt-weighted averages, gains with and without MuSR, and Figure 5 |
+| Aggregate | [fallback.json](../reliability_extension/results/fallback.json) and [lodo.json](../reliability_extension/results/lodo.json) | Per-family AIQ, calibration and detection summaries, equal and prompt-weighted averages, gains with and without MuSR, and Figure 7 |
 | Additional private checks | Both JSON files, a local `data/routing.parquet` and `data/meta.json` | Held-out global prior, hindsight mixtures, row counts and prior sensitivity to replacing output-length means at the original scale |
 
 Both modes need the JSON inputs. The second mode does not recover individual router decisions or independently recompute the seen-family prior.
@@ -23,4 +23,4 @@ python verify_reliability.py --ext "$EXT"
 python fig_reliability.py
 ```
 
-The plotter reads `reliability_numbers.json` next to itself and writes `fig12_reliability` in PDF and PNG. That internal name corresponds to paper Figure 5. If the program reports a skipped score check, all reference numbers came from the summaries. A zero mismatch count applies only to the two reference policies and counts tested.
+The plotter reads `reliability_numbers.json` next to itself and writes `fig12_reliability` in PDF and PNG. That internal name corresponds to report Figure 7 and repository file [figure-05.png](../docs/figures/figure-05.png). If the program reports a skipped score check, all reference numbers came from the summaries. A zero mismatch count applies only to the two reference policies and counts tested.

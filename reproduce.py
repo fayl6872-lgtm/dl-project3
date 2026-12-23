@@ -1,4 +1,4 @@
-"""Rebuild paper tables and nine figures from aggregate data in isolation."""
+"""Rebuild two summaries and nine repository figures from aggregate data in isolation."""
 import argparse
 import csv
 import json
@@ -12,7 +12,7 @@ import tempfile
 from statistics import mean
 
 ROOT = Path(__file__).resolve().parent
-# Paper number -> original plot function and file stem.
+# Repository figure ID -> original plot function and file stem.
 PLOTS = {
     3: ("decomposition", "fig3_gain_decomposition"),
     4: ("shift", "fig6_leave_family_out"),
@@ -136,7 +136,7 @@ def rebuild(tmp):
         for suffix, prefix in [(".png", b"\x89PNG"), (".pdf", b"%PDF")]:
             src = stem.with_suffix(suffix)
             if not src.is_file() or not src.read_bytes().startswith(prefix):
-                raise ValueError(f"Missing or invalid paper figure {i}: {src.name}")
+                raise ValueError(f"Missing or invalid repository figure {i}: {src.name}")
             shutil.copyfile(src, out / "figures" / f"figure-{i:02d}{suffix}")
     return out
 

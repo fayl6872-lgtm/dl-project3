@@ -1,4 +1,4 @@
-"""Draw the paper's Figure 5 from the output of verify_reliability.py. No number is typed in here.
+"""Draw the report's Figure 7 from the output of verify_reliability.py. No number is typed in here.
 usage: python fig_reliability.py   (reads reliability_numbers.json in this folder and writes the figure here)"""
 import json
 from pathlib import Path

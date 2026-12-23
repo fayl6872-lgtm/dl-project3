@@ -2,7 +2,7 @@
 
 **How much does a router gain by reading each prompt?** We trained lightweight models to choose an LLM before generation, then measured what happens when the router loses information about individual prompts or encounters a task family it never trained on.
 
-[Reproduce the results](#quick-start) · [Explore the 12 figures](docs/RESULTS.md) · [Main study](main_study/README.md) · [Reliability extension](reliability_extension/README.md) · [Data sources](docs/DATA.md)
+[Reproduce the results](#quick-start) · [Report figures and supplementary plots](docs/RESULTS.md) · [Main study](main_study/README.md) · [Reliability extension](reliability_extension/README.md) · [Data sources](docs/DATA.md)
 
 ## What we found
 
@@ -34,7 +34,7 @@ python reproduce.py --output build/report
 
 After installation the command works offline on CPU. It reads the saved aggregates, checks key numbers at the paper's precision, and writes two Markdown summaries, a reliability JSON and **nine figures** in PDF and PNG. It requires no model weights, API keys, benchmark downloads or training. Use `python reproduce.py` for a temporary check, or choose a new output directory to keep the files.
 
-The other three plots use the original datasets. All twelve are available in the [figure index](docs/RESULTS.md). Rebuilding the tables checks consistency across saved files. It cannot recover individual predictions, rerun a paired bootstrap or establish that a new training run will match.
+The other three plots require prepared datasets. The [figure index](docs/RESULTS.md) maps the eight report figures to their files and lists four supplementary plots. Generated filenames follow the repository index. Rebuilding the tables checks consistency across saved files. It cannot recover individual predictions, rerun a paired bootstrap or establish that a new training run will match.
 
 ## How the router works
 
@@ -48,7 +48,9 @@ The experiment uses existing model answers. It does not serve live LLM traffic. 
 
 An independent nine-model experiment measures quality across a compute budget using AIQ. A distance detector switches flagged prompts to a global prior based on training scores. At the 10% validation threshold, mean AIQ improved from **0.673 to 0.706** on held-out families and fell from **0.780 to 0.777** on seen families. Always using the prior scored **0.711** and **0.739**, respectively.
 
-![Figure 5. Fallback has its largest gains on MuSR and MATH. The second panel shows the trade-off between seen and held-out families.](docs/figures/figure-05.png)
+![Figure 7. Fallback has its largest gains on MuSR and MATH. The second panel shows the trade-off between seen and held-out families.](docs/figures/figure-05.png)
+
+On the ordinary test split, the extension estimates **48% lower compute cost** with MiniLM and length features and **46%** with MiniLM alone at the reference quality. [Check the saved estimates](reliability_extension/README.md#compute-savings) separately from the held-out experiment.
 
 The extension uses different models, splits and cost units. Its AIQ cannot be compared numerically with the main study's utility gains. Held-out families contribute to cost statistics. The impact on the learned router is unknown, and only aggregate held-out results survive. [Protocol and limitations](reliability_extension/README.md)
 
