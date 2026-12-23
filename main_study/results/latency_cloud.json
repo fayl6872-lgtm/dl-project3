@@ -1,0 +1,49 @@
+{
+ "minilm": {
+  "encoder": {
+   "median_ms": 16.526356999747804,
+   "p95_ms": 27.45648819955022
+  },
+  "surface": {
+   "median_ms": 0.22345100023812847,
+   "p95_ms": 0.7076225502260057
+  },
+  "heads_and_rule": {
+   "median_ms": 0.29911799992987653,
+   "p95_ms": 0.4251328998179815
+  },
+  "total": {
+   "median_ms": 17.0669019998968,
+   "p95_ms": 28.217133449288667
+  },
+  "encoder_params": 22713216
+ },
+ "bge": {
+  "encoder": {
+   "median_ms": 22.78010850022838,
+   "p95_ms": 55.66378935018292
+  },
+  "surface": {
+   "median_ms": 0.20016299959024764,
+   "p95_ms": 0.5694148000202394
+  },
+  "heads_and_rule": {
+   "median_ms": 0.28496450067905243,
+   "p95_ms": 0.3768113495880243
+  },
+  "total": {
+   "median_ms": 23.223790999963967,
+   "p95_ms": 57.004540700154394
+  },
+  "encoder_params": 33360000
+ },
+ "setup": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "threads": 4,
+  "torch": "2.16.0+cu132",
+  "queries": 200,
+  "warmup": 20,
+  "batch": 1,
+  "dtype": "bfloat16 autocast"
+ }
+}

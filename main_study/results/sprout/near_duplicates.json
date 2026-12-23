@@ -1,0 +1,26 @@
+{
+ "GPQA": {
+  "n_test": 94,
+  "flagged": 0
+ },
+ "MATH": {
+  "n_test": 1462,
+  "flagged": 102
+ },
+ "MMLU-Pro": {
+  "n_test": 1772,
+  "flagged": 38
+ },
+ "MuSR": {
+  "n_test": 123,
+  "flagged": 36
+ },
+ "OpenHermes": {
+  "n_test": 2909,
+  "flagged": 99
+ },
+ "RAGBench": {
+  "n_test": 273,
+  "flagged": 46
+ }
+}
